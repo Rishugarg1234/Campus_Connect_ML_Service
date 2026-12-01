@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+predictions.jsonl
+ml-service-v1.tar
